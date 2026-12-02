@@ -2,14 +2,22 @@
 
 喜欢把生活里的事做成看得见的小东西：去过的城市摆上地图，想记录的瞬间做成页面。
 
-### 🌟 精选开源项目
+### 🌟 精选项目
 
-- 🗺️ **[travel-footprints](https://github.com/takajie6223-cloud/travel-footprints)** —— 纯前端旅行足迹手账，支持 全国 → 省 → 市 → 区县 逐级下钻着色与足迹统计 · [在线体验](https://takajie6223-cloud.github.io/travel-footprints/)
-- ✨ **[horoscope](https://github.com/takajie6223-cloud/horoscope)** —— 纯前端十二星座小站，每日运势、生日查星座、78组全矩阵性格配对 · [在线体验](https://takajie6223-cloud.github.io/horoscope/)
-- 🐍 **[Snake-Deluxe](https://github.com/takajie6223-cloud/Snake-Deluxe)** —— 现代霓虹风格贪吃蛇游戏，支持多难度、特殊道具、动态粒子与高分榜
-- ⚖️ **[legal-consult-miniprogram](https://github.com/takajie6223-cloud/legal-consult-miniprogram)** —— 法律咨询与智能合同审查系统，内置诉讼时效推算、诉讼费分段计算、高风险格式条款智能审查
-- 🍵 **[tea-mall-miniprogram](https://github.com/takajie6223-cloud/tea-mall-miniprogram)** —— 禅意茶文化商城小程序，茶品选购、规格库存核算、茶道专栏与订单闭环
-- 📱 **[nvc-devices](https://github.com/takajie6223-cloud/nvc-devices)** —— 多端词汇采集状态监控看板，即时通信探针与设备心跳展示 · [在线查看](https://takajie6223-cloud.github.io/nvc-devices/)
+- 📚 **[japanese-reading-assistant](https://github.com/takajie6223-cloud/japanese-reading-assistant)** —— 日语划词翻译 Chrome 插件：离线 JMdict 词典、音调标注、FSRS 生词本与 Anki 导出
+- 📰 **[english-news-vocabulary](https://github.com/takajie6223-cloud/english-news-vocabulary)** —— 新闻取词生词本 Chrome 插件：38 万词离线词典、YouTube 双语字幕、FSRS 拼写复习
+- 🗺️ **[travel-footprints](https://github.com/takajie6223-cloud/travel-footprints)** —— 纯前端旅行足迹手账：全国 → 省 → 市 → 区县逐级下钻着色与足迹统计 · [在线体验](https://takajie6223-cloud.github.io/travel-footprints/)
+- ✨ **[horoscope](https://github.com/takajie6223-cloud/horoscope)** —— 纯前端十二星座小站：每日运势、生日查星座、78 组全矩阵性格配对 · [在线体验](https://takajie6223-cloud.github.io/horoscope/)
+- ⚖️ **[legal-consult-miniprogram](https://github.com/takajie6223-cloud/legal-consult-miniprogram)** —— 自托管法律咨询小程序：本地大模型 + 法条库（内容仅供参考，不构成法律意见）
+- 🍵 **[tea-mall-miniprogram](https://github.com/takajie6223-cloud/tea-mall-miniprogram)** —— 一叶春秋：国风茶叶商城小程序
+- 🗞️ **[daily-news](https://github.com/takajie6223-cloud/daily-news)** —— 双语新闻日报：每天一页报纸版式的中英双版新闻摘要 · [在线阅读](https://takajie6223-cloud.github.io/daily-news/)
+- 📱 **[nvc-devices](https://github.com/takajie6223-cloud/nvc-devices)** —— 英语专业助手 Pro 设备管理页：授权码绑定查询与自助解绑 · [在线使用](https://takajie6223-cloud.github.io/nvc-devices/devices.html)
+
+### About
+
+Hi, I'm Jason. I build small, visible things from everyday life: Chrome extensions for Japanese and English reading, a bilingual daily news digest, and playful front-end pages like a travel-footprints map and a horoscope site. Most projects are pure static front-end — open the live links above and try them right away.
+
+⭐ 如果这些项目对你有帮助，欢迎点 Star 支持
 
 ---
 
